@@ -1,0 +1,216 @@
+{
+  "clips": {
+    "reference": "testset/smoke/reference.tsv",
+    "audio_dir": "testset/smoke/audio"
+  },
+  "groups": {
+    "code_mixed": "^medibeng_",
+    "bengali_only": "^(dw_bangla|somoy_tv)_"
+  },
+  "runtimes": {
+    "whisperkit": {
+      "command": [
+        ".build/release/asr-bench",
+        "transcribe",
+        "{model}",
+        "{options}"
+      ]
+    },
+    "hf_whisper": {
+      "command": [
+        "${BANGLISH_MODELS_DIR}/.whisperkittools/.venv/bin/python",
+        "bench/workers/hf_whisper.py",
+        "{options}"
+      ]
+    },
+    "nemo": {
+      "command": [
+        "${BANGLISH_MODELS_DIR}/.nemoenv/bin/python",
+        "bench/workers/nemo_ctc.py",
+        "{options}"
+      ]
+    },
+    "omniasr": {
+      "command": [
+        "/usr/bin/env",
+        "DYLD_FALLBACK_LIBRARY_PATH=${BANGLISH_MODELS_DIR}/.omnienv/extra_libs",
+        "FAIRSEQ2_CACHE_DIR=${BANGLISH_MODELS_DIR}/.fairseq2-cache",
+        "${BANGLISH_MODELS_DIR}/.omnienv/bin/python",
+        "bench/workers/omniasr.py",
+        "{options}"
+      ]
+    }
+  },
+  "models": [
+    {
+      "tag": "mozilla_coreml_int8ane_bn",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {},
+      "note": "Current default. Exactly the app's decoding settings."
+    },
+    {
+      "tag": "mozilla_coreml_fp16_bn",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn",
+      "options": {}
+    },
+    {
+      "tag": "mozilla_hf_fp16_bn",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@mozilla_hf",
+        "tokenizer_dir": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn",
+        "dtype": "float16",
+        "device": "mps"
+      },
+      "note": "Original weights, Hugging Face decoding, 448-token limit."
+    },
+    {
+      "tag": "mozilla_hf_fp16_bn_nosuppress_224",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@mozilla_hf",
+        "tokenizer_dir": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn",
+        "dtype": "float16",
+        "device": "mps",
+        "max_tokens": 224,
+        "suppress": "none"
+      },
+      "note": "Original weights, WhisperKit's token rules (224 limit, nothing suppressed)."
+    },
+    {
+      "tag": "mozilla_hf_fp16_auto",
+      "runtime": "hf_whisper",
+      "language": "auto",
+      "options": {
+        "model_dir": "@mozilla_hf",
+        "tokenizer_dir": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn",
+        "dtype": "float16",
+        "device": "mps"
+      }
+    },
+    {
+      "tag": "mozilla_coreml_int8ane_auto",
+      "runtime": "whisperkit",
+      "language": "auto",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {}
+    },
+    {
+      "tag": "mozilla_coreml_int8ane_bn_nosplit",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {
+        "split": false
+      }
+    },
+    {
+      "tag": "mozilla_coreml_int8ane_bn_timestamps",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {
+        "timestamps": true
+      }
+    },
+    {
+      "tag": "mozilla_coreml_int8ane_bn_noprefill",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {
+        "prefillPrompt": false
+      }
+    },
+    {
+      "tag": "mozilla_coreml_int8ane_bn_suppress",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {
+        "suppressTokens": "@generation_config",
+        "suppressBlank": true
+      },
+      "note": "Same token suppression as Hugging Face."
+    },
+    {
+      "tag": "shhossain_hf_fp16_bn",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@shhossain_hf",
+        "tokenizer_dir": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn",
+        "dtype": "float16",
+        "device": "mps"
+      },
+      "note": "Full weights only. The LoRA adapter in the repo is not applied."
+    },
+    {
+      "tag": "tugstugi_medium_hf_fp16_bn",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@tugstugi",
+        "tokenizer_dir": "@tugstugi",
+        "dtype": "float16",
+        "device": "mps"
+      },
+      "note": "float16 copy of the published float32 weights"
+    },
+    {
+      "tag": "openai_turbo_hf_fp16_bn",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@openai_turbo",
+        "tokenizer_dir": "@openai_turbo",
+        "dtype": "float16",
+        "device": "mps"
+      }
+    },
+    {
+      "tag": "openai_turbo_hf_fp16_auto",
+      "runtime": "hf_whisper",
+      "language": "auto",
+      "options": {
+        "model_dir": "@openai_turbo",
+        "tokenizer_dir": "@openai_turbo",
+        "dtype": "float16",
+        "device": "mps"
+      }
+    },
+    {
+      "tag": "titu_conformer_nemo_cpu",
+      "runtime": "nemo",
+      "language": "bn",
+      "options": {
+        "model_path": "${BANGLISH_MODELS_DIR}/hishab_titu_stt_bn_conformer_large/titu_stt_bn_conformer_large.nemo",
+        "device": "cpu"
+      },
+      "note": "float32 on CPU, greedy CTC, no language model. Bengali only."
+    },
+    {
+      "tag": "omniasr_ctc_300m_cpu",
+      "runtime": "omniasr",
+      "language": "none",
+      "options": {
+        "model_card": "omniASR_CTC_300M",
+        "device": "cpu",
+        "dtype": "float32"
+      },
+      "note": "CTC model, takes no language setting. float32 on CPU."
+    }
+  ],
+  "paths": {
+    "mozilla_hf": "${BANGLISH_MODELS_DIR}/.hf-cache/hub/models--mozilla-ai--whisper-large-v3-turbo-bn/snapshots/ae19d9c2647ce68383e519b69d535a4d2eae579d",
+    "shhossain_hf": "${BANGLISH_MODELS_DIR}/.hf-cache/hub/models--shhossain--whisper-large-v3-turbo-bn/snapshots/3bfb1964add2ce4cc3dfcd89ab8487688dc8bd42",
+    "tugstugi": "${BANGLISH_MODELS_DIR}/bengaliAI_tugstugi-whisper-medium-fp16",
+    "openai_turbo": "${BANGLISH_MODELS_DIR}/openai_whisper-large-v3-turbo-hf"
+  }
+}

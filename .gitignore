@@ -1,0 +1,89 @@
+# Private notes, originals and local backups
+private/
+bench/backup_*/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+kaggle.json
+.claude/
+
+# macOS, editors
+.DS_Store
+.idea/
+.vscode/
+
+# Swift and Xcode
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.*env/
+.ipynb_checkpoints/
+
+# Model weights, Core ML models, conversion files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.nemo
+*.onnx
+*.gguf
+*.npz
+*.mlmodel
+*.mlmodelc/
+*.mlpackage/
+*.partial
+.cache/
+.hf-cache/
+.whisperkittools/
+.fairseq2-cache/
+
+# Audio and datasets. Third-party recordings must not be redistributed.
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.aiff
+*.caf
+*.parquet
+*.arrow
+.datasets/
+
+# Test sets hold third-party transcripts. Only files without any are kept.
+testset/*
+!testset/README.md
+!testset/banspeech/
+testset/banspeech/*
+!testset/banspeech/pool.json
+!testset/banspeech/exclusions.tsv
+
+# Benchmark output holds third-party transcripts and model output. Only score tables are kept.
+bench/probes/
+bench/results/*
+!bench/results/comparison.csv
+!bench/results/error_attribution.csv
+bench/banspeech/annotations/
+bench/banspeech/results/*
+!bench/banspeech/results/dev/
+!bench/banspeech/results/joined/
+bench/banspeech/results/*/*
+!bench/banspeech/results/*/domains.csv
+!bench/banspeech/results/*/differences.csv
+/results_*.tsv
+
+# Logs
+*.log
+stderr*.txt

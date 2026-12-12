@@ -1,0 +1,137 @@
+{
+ "dataset": "SUST-CSE-Speech/banspeech",
+ "revision": "8d45376b583245a19f13000ea371c54657d4ad66",
+ "seed": 42,
+ "bands": [
+  [
+   0,
+   2,
+   0.25
+  ],
+  [
+   2,
+   5,
+   0.35
+  ],
+  [
+   5,
+   10,
+   0.25
+  ],
+  [
+   10,
+   30.01,
+   0.15
+  ]
+ ],
+ "sources": {
+  "drama_11_d": {
+   "domain": "drama_series",
+   "split": "holdout",
+   "available": 97,
+   "picked": 20
+  },
+  "drama_10_d": {
+   "domain": "drama_series",
+   "split": "dev",
+   "available": 416,
+   "picked": 60
+  },
+  "interview_maasranga_10_d": {
+   "domain": "celebrity_interview",
+   "split": "holdout",
+   "available": 189,
+   "picked": 15
+  },
+  "interview_maasranga_11_d": {
+   "domain": "celebrity_interview",
+   "split": "dev",
+   "available": 102,
+   "picked": 13
+  },
+  "interview_maasranga_13_d": {
+   "domain": "celebrity_interview",
+   "split": "dev",
+   "available": 80,
+   "picked": 12
+  },
+  "interview_maasranga_14_d": {
+   "domain": "celebrity_interview",
+   "split": "dev",
+   "available": 25,
+   "picked": 8
+  },
+  "interview_maasranga_12_d": {
+   "domain": "celebrity_interview",
+   "split": "dev",
+   "available": 165,
+   "picked": 12
+  },
+  "class_onnorokom_108_d": {
+   "domain": "class_lecture",
+   "split": "holdout",
+   "available": 45,
+   "picked": 7
+  },
+  "class_onnorokom_107_d": {
+   "domain": "class_lecture",
+   "split": "dev",
+   "available": 72,
+   "picked": 6
+  },
+  "class_onnorokom_105_d": {
+   "domain": "class_lecture",
+   "split": "dev",
+   "available": 198,
+   "picked": 6
+  },
+  "class_onnorokom_106_d": {
+   "domain": "class_lecture",
+   "split": "dev",
+   "available": 32,
+   "picked": 6
+  },
+  "class_onnorokom_101_d": {
+   "domain": "class_lecture",
+   "split": "dev",
+   "available": 48,
+   "picked": 5
+  },
+  "talkshow_banglavision_35_d": {
+   "domain": "political_talkshow",
+   "split": "holdout",
+   "available": 270,
+   "picked": 5
+  },
+  "talkshow_banglavision_36_d": {
+   "domain": "political_talkshow",
+   "split": "dev",
+   "available": 508,
+   "picked": 15
+  },
+  "news_shomoy_11_d": {
+   "domain": "television_news",
+   "split": "holdout",
+   "available": 331,
+   "picked": 3
+  },
+  "news_shomoy_12_d": {
+   "domain": "television_news",
+   "split": "dev",
+   "available": 204,
+   "picked": 4
+  },
+  "news_shomoy_13_d": {
+   "domain": "television_news",
+   "split": "dev",
+   "available": 20,
+   "picked": 2
+  },
+  "news_shomoy_14_d": {
+   "domain": "television_news",
+   "split": "dev",
+   "available": 16,
+   "picked": 1
+  }
+ }
+}

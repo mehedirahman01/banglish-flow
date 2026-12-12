@@ -1,0 +1,26 @@
+id	why
+bs_drama_d02	random sample
+bs_drama_d08	random sample
+bs_drama_d41	random sample
+bs_drama_d48	random sample
+bs_interview_d15	random sample
+bs_interview_d16	random sample
+bs_interview_d18	random sample
+bs_lecture_d05	random sample
+bs_talkshow_d12	random sample
+bs_news_d01	random sample
+bs_talkshow_d11	clearest suspected reference error
+bs_talkshow_d13	models agree against the reference
+bs_drama_d39	models agree against the reference
+bs_drama_d20	models agree against the reference
+bs_drama_d29	models agree against the reference
+bs_interview_d43	models agree against the reference
+bs_lecture_d08	models agree against the reference
+bs_interview_d41	models disagree most with each other
+bs_drama_d56	models disagree most with each other
+bs_drama_d58	models disagree most with each other
+bs_drama_d32	highest error in every model
+bs_talkshow_d15	highest error in every model
+bs_drama_d37	English words the models handle differently
+bs_drama_d44	English words the models handle differently
+bs_lecture_d01	English words the models handle differently

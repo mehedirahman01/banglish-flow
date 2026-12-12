@@ -1,0 +1,5 @@
+# Environment .dataenv: preparing the test sets. Python 3.11.
+huggingface_hub==2.7.0
+numpy==2.4.6
+pyarrow==26.0.1
+soundfile==0.14.0

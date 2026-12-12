@@ -1,0 +1,12 @@
+# Running the PyTorch Whisper models (tugstugi, original Mozilla). Python 3.11.
+# The benchmark used the whisperkittools environment made by scripts/convert_model.sh
+# (whisperkittools commit 84f77a83c8f530022ae55fbb1a64b3351ef63c7a), which has these versions.
+huggingface_hub==0.36.2
+numpy==2.3.5
+safetensors==0.8.0
+tokenizers==0.21.4
+torch==2.5.0
+transformers==4.53.0
+# Only for converting models to Core ML:
+argmaxtools==0.1.23
+coremltools==9.0

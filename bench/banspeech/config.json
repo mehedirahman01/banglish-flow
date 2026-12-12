@@ -1,0 +1,95 @@
+{
+  "about": "BanSpeech benchmark. Same model settings as bench/config.json. The dev and joined sets can be run; the holdout set needs --holdout-i-have-frozen-the-config. The timing set is 20 dev clips run a second time, to see how much other apps affect speed. The mixed set is the ten older synthetic Bangla-English clips, for the pause splitter only.",
+  "sets": {
+    "dev": "testset/banspeech/manifest_dev.tsv",
+    "joined": "testset/banspeech/manifest_joined.tsv",
+    "timing": "testset/banspeech/manifest_timing.tsv",
+    "mixed": "testset/banspeech/manifest_mixed.tsv",
+    "holdout": "testset/banspeech/manifest_holdout.tsv"
+  },
+  "warmup_clips": [
+    "testset/smoke/audio/medibeng_02.wav",
+    "testset/smoke/audio/medibeng_05.wav",
+    "testset/smoke/audio/medibeng_08.wav"
+  ],
+  "runtimes": {
+    "nemo": {
+      "command": [
+        "${BANGLISH_MODELS_DIR}/.nemoenv/bin/python",
+        "bench/workers/nemo_ctc.py",
+        "{options}"
+      ]
+    },
+    "hf_whisper": {
+      "command": [
+        "${BANGLISH_MODELS_DIR}/.whisperkittools/.venv/bin/python",
+        "bench/workers/hf_whisper.py",
+        "{options}"
+      ]
+    },
+    "whisperkit": {
+      "command": [
+        ".build/release/asr-bench",
+        "transcribe",
+        "{model}",
+        "{options}"
+      ]
+    }
+  },
+  "models": [
+    {
+      "tag": "hishab",
+      "runtime": "nemo",
+      "language": "bn",
+      "options": {
+        "model_path": "${BANGLISH_MODELS_DIR}/hishab_titu_stt_bn_conformer_large/titu_stt_bn_conformer_large.nemo",
+        "device": "cpu"
+      },
+      "note": "float32 on CPU, greedy CTC, no language model. Bengali only.",
+      "name": "Hishab Conformer"
+    },
+    {
+      "tag": "tugstugi",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@tugstugi",
+        "tokenizer_dir": "@tugstugi",
+        "dtype": "float16",
+        "device": "mps"
+      },
+      "note": "float16 copy of the published float32 weights",
+      "name": "tugstugi medium"
+    },
+    {
+      "tag": "tugstugi_pause",
+      "runtime": "hf_whisper",
+      "language": "bn",
+      "options": {
+        "model_dir": "@tugstugi",
+        "tokenizer_dir": "@tugstugi",
+        "dtype": "float16",
+        "device": "mps",
+        "pause_split": {
+          "min_pause_s": 0.3,
+          "quiet_db": 18,
+          "min_chunk_s": 1.0
+        }
+      },
+      "note": "Splitter settings chosen from audio levels only, before any BanSpeech clip was transcribed.",
+      "name": "tugstugi + pause split"
+    },
+    {
+      "tag": "mozilla",
+      "runtime": "whisperkit",
+      "language": "bn",
+      "model": "${BANGLISH_MODELS_DIR}/mozilla-ai_whisper-large-v3-turbo-bn-ane",
+      "options": {},
+      "note": "Current default. Exactly the app's decoding settings.",
+      "name": "Mozilla turbo-bn"
+    }
+  ],
+  "paths": {
+    "tugstugi": "${BANGLISH_MODELS_DIR}/bengaliAI_tugstugi-whisper-medium-fp16"
+  }
+}

@@ -1,0 +1,7 @@
+domain,clips,words,clips_with_english,clips_with_english_or_loanword,clips_with_two_or_more,clips_with_phrase,clips_with_bengali_ending,english_words,loanwords,english_pct_of_words
+drama_series,514,5027,92,149,25,4,10,139,113,2.8
+celebrity_interview,561,5102,147,178,48,1,38,230,51,4.5
+class_lecture,397,5620,204,219,91,7,43,477,73,8.5
+political_talkshow,813,4912,134,194,38,6,29,180,101,3.7
+television_news,571,4543,43,133,9,0,11,57,143,1.3
+ALL,2856,25204,620,873,211,18,131,1083,481,4.3

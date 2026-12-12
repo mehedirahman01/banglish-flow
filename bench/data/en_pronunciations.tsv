@@ -1,0 +1,49 @@
+# English word<TAB>ARPAbet without stress; "|" separates accepted variants.
+# Hand-written for the English words in testset/smoke/reference.tsv (standard General American / British).
+# evaluate_models.py stops if a reference contains an English word that is not listed here.
+a	AH|EY
+accordingly	AH K AO R D IH NG L IY|AH K AO D IH NG L IY
+action	AE K SH AH N
+and	AE N D|AH N
+better	B EH T ER|B EH T AH
+but	B AH T
+can	K AE N|K AH N
+check	CH EH K
+closer	K L OW S ER|K L OW S AH|K L OW Z ER
+collect	K AH L EH K T
+condition	K AH N D IH SH AH N
+crucial	K R UW SH AH L|K R UW SH IY AH L
+doesn't	D AH Z AH N T|D AH Z N T
+essential	IH S EH N SH AH L|EH S EH N SH IY AH L
+for	F AO R|F AO
+from	F R AH M|F R AO M
+get	G EH T
+health	HH EH L TH
+if	IH F
+it	IH T
+it's	IH T S
+let	L EH T
+let's	L EH T S
+look	L UH K
+managing	M AE N IH JH IH NG
+me	M IY
+monitor	M AA N IH T ER|M AO N IH T AH
+more	M AO R|M AO
+overall	OW V ER AO L|OW V AH R AO L
+pharmacy	F AA R M AH S IY|F AA M AH S IY
+plan	P L AE N
+please	P L IY Z
+schedule	SH EH D Y UW L|S K EH JH UW L|S K EH JH UH L
+so	S OW
+soon	S UW N
+start	S T AA R T|S T AA T
+take	T EY K
+the	DH AH|DH IY
+then	DH EH N
+to	T UW|T AH
+track	T R AE K
+treatment	T R IY T M AH N T
+up	AH P
+we	W IY
+will	W IH L
+your	Y AO R|Y UH R|Y AO

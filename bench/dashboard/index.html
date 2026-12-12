@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BanSpeech review</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header>
+  <h1>BanSpeech review</h1>
+  <nav><button id="tab-overview">Overview</button><button id="tab-clips">Clips</button></nav>
+  <label>Set <select id="set"><option value="dev">Development (150)</option><option value="joined">Rejoined with pauses (30)</option></select></label>
+  <span id="progress"></span>
+  <button id="recompute" title="Scores again, using your verified references">Recompute scores</button>
+</header>
+<p id="message" role="status"></p>
+<main id="overview"></main>
+<main id="clips" hidden>
+  <section id="filters"></section>
+  <div id="split"><ol id="list"></ol><article id="clip"></article></div>
+</main>
+<script src="/app.js"></script>
+</body></html>

@@ -1,0 +1,141 @@
+group,a,b,wer,resampled,units,a_minus_b,low,high,excludes_zero
+ALL,hishab,tugstugi,strict,clips,30,2.03,-0.67,4.62,0
+ALL,hishab,tugstugi,strict,sources,9,2.03,-1.61,4.07,0
+ALL,hishab,tugstugi,norm,clips,30,0.65,-1.73,2.91,0
+ALL,hishab,tugstugi,norm,sources,9,0.65,-2.29,2.65,0
+ALL,hishab,tugstugi_pause,strict,clips,30,2.51,-0.36,5.11,0
+ALL,hishab,tugstugi_pause,strict,sources,9,2.51,0.0,4.11,0
+ALL,hishab,tugstugi_pause,norm,clips,30,0.73,-1.52,2.71,0
+ALL,hishab,tugstugi_pause,norm,sources,9,0.73,-0.49,1.49,0
+ALL,hishab,mozilla,strict,clips,30,-24.98,-30.49,-19.79,1
+ALL,hishab,mozilla,strict,sources,9,-24.98,-30.91,-14.45,1
+ALL,hishab,mozilla,norm,clips,30,-26.48,-31.72,-21.75,1
+ALL,hishab,mozilla,norm,sources,9,-26.48,-32.61,-15.87,1
+ALL,tugstugi,mozilla,strict,clips,30,-27.01,-31.6,-22.36,1
+ALL,tugstugi,mozilla,strict,sources,9,-27.01,-33.84,-15.23,1
+ALL,tugstugi,mozilla,norm,clips,30,-27.13,-31.35,-23.12,1
+ALL,tugstugi,mozilla,norm,sources,9,-27.13,-33.4,-16.39,1
+ALL,tugstugi_pause,tugstugi,strict,clips,30,-0.49,-2.17,1.22,0
+ALL,tugstugi_pause,tugstugi,strict,sources,9,-0.49,-4.54,2.14,0
+ALL,tugstugi_pause,tugstugi,norm,clips,30,-0.08,-2.06,1.91,0
+ALL,tugstugi_pause,tugstugi,norm,sources,9,-0.08,-3.4,2.69,0
+conversation (drama + interviews),hishab,tugstugi,strict,clips,20,3.11,-0.39,6.59,0
+conversation (drama + interviews),hishab,tugstugi,strict,sources,5,3.11,0.21,4.67,1
+conversation (drama + interviews),hishab,tugstugi,norm,clips,20,1.8,-0.81,4.34,0
+conversation (drama + interviews),hishab,tugstugi,norm,sources,5,1.8,1.09,3.57,1
+conversation (drama + interviews),hishab,tugstugi_pause,strict,clips,20,2.16,-1.15,5.35,0
+conversation (drama + interviews),hishab,tugstugi_pause,strict,sources,5,2.16,-0.82,3.73,0
+conversation (drama + interviews),hishab,tugstugi_pause,norm,clips,20,0.84,-1.8,3.28,0
+conversation (drama + interviews),hishab,tugstugi_pause,norm,sources,5,0.84,0.26,1.06,1
+conversation (drama + interviews),hishab,mozilla,strict,clips,20,-31.38,-38.45,-25.03,1
+conversation (drama + interviews),hishab,mozilla,strict,sources,5,-31.38,-33.62,-27.48,1
+conversation (drama + interviews),hishab,mozilla,norm,clips,20,-32.57,-39.41,-26.41,1
+conversation (drama + interviews),hishab,mozilla,norm,sources,5,-32.57,-35.09,-28.1,1
+conversation (drama + interviews),tugstugi,mozilla,strict,clips,20,-34.49,-40.09,-28.88,1
+conversation (drama + interviews),tugstugi,mozilla,strict,sources,5,-34.49,-36.82,-30.44,1
+conversation (drama + interviews),tugstugi,mozilla,norm,clips,20,-34.37,-39.66,-29.11,1
+conversation (drama + interviews),tugstugi,mozilla,norm,sources,5,-34.37,-36.43,-31.46,1
+conversation (drama + interviews),tugstugi_pause,tugstugi,strict,clips,20,0.96,-0.82,2.75,0
+conversation (drama + interviews),tugstugi_pause,tugstugi,strict,sources,5,0.96,0.45,2.38,1
+conversation (drama + interviews),tugstugi_pause,tugstugi,norm,clips,20,0.96,-1.42,3.25,0
+conversation (drama + interviews),tugstugi_pause,tugstugi,norm,sources,5,0.96,0.09,3.17,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi,strict,clips,20,0.63,-2.46,3.51,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi,strict,sources,8,0.63,-2.71,3.49,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi,norm,clips,20,0.38,-2.73,3.16,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi,norm,sources,8,0.38,-3.39,3.22,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi_pause,strict,clips,20,1.65,-1.48,4.64,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi_pause,strict,sources,8,1.65,-0.61,4.18,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi_pause,norm,clips,20,0.51,-1.97,2.81,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,tugstugi_pause,norm,sources,8,0.51,-0.93,1.65,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,mozilla,strict,clips,20,-20.79,-29.18,-12.95,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,mozilla,strict,sources,8,-20.79,-28.83,-11.94,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,mozilla,norm,clips,20,-22.12,-30.23,-15.03,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",hishab,mozilla,norm,sources,8,-22.12,-30.29,-13.05,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi,mozilla,strict,clips,20,-21.42,-28.01,-14.75,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi,mozilla,strict,sources,8,-21.42,-29.73,-13.04,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi,mozilla,norm,clips,20,-22.5,-28.76,-16.62,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi,mozilla,norm,sources,8,-22.5,-30.72,-14.35,1
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi_pause,tugstugi,strict,clips,20,-1.01,-2.84,1.04,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi_pause,tugstugi,strict,sources,8,-1.01,-5.96,2.8,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi_pause,tugstugi,norm,clips,20,-0.13,-2.11,2.13,0
+"spontaneous, not scripted (interviews, lectures, talk shows)",tugstugi_pause,tugstugi,norm,sources,8,-0.13,-4.6,3.5,0
+drama_series,hishab,tugstugi,strict,clips,10,4.5,-0.78,9.16,0
+drama_series,hishab,tugstugi,strict,sources,1,4.5,,,0
+drama_series,hishab,tugstugi,norm,clips,10,1.13,-2.63,4.74,0
+drama_series,hishab,tugstugi,norm,sources,1,1.13,,,0
+drama_series,hishab,tugstugi_pause,strict,clips,10,4.05,-1.52,8.79,0
+drama_series,hishab,tugstugi_pause,strict,sources,1,4.05,,,0
+drama_series,hishab,tugstugi_pause,norm,clips,10,1.13,-3.37,4.81,0
+drama_series,hishab,tugstugi_pause,norm,sources,1,1.13,,,0
+drama_series,hishab,mozilla,strict,clips,10,-32.43,-37.65,-27.67,1
+drama_series,hishab,mozilla,strict,sources,1,-32.43,,,0
+drama_series,hishab,mozilla,norm,clips,10,-34.23,-39.12,-30.05,1
+drama_series,hishab,mozilla,norm,sources,1,-34.23,,,0
+drama_series,tugstugi,mozilla,strict,clips,10,-36.94,-42.0,-31.26,1
+drama_series,tugstugi,mozilla,strict,sources,1,-36.94,,,0
+drama_series,tugstugi,mozilla,norm,clips,10,-35.36,-39.47,-30.63,1
+drama_series,tugstugi,mozilla,norm,sources,1,-35.36,,,0
+drama_series,tugstugi_pause,tugstugi,strict,clips,10,0.45,-2.7,3.29,0
+drama_series,tugstugi_pause,tugstugi,strict,sources,1,0.45,,,0
+drama_series,tugstugi_pause,tugstugi,norm,clips,10,0.0,-4.19,3.72,0
+drama_series,tugstugi_pause,tugstugi,norm,sources,1,0.0,,,0
+celebrity_interview,hishab,tugstugi,strict,clips,10,1.53,-3.02,6.33,0
+celebrity_interview,hishab,tugstugi,strict,sources,4,1.53,0.0,4.59,0
+celebrity_interview,hishab,tugstugi,norm,clips,10,2.56,-1.21,6.43,0
+celebrity_interview,hishab,tugstugi,norm,sources,4,2.56,1.1,4.48,1
+celebrity_interview,hishab,tugstugi_pause,strict,clips,10,0.0,-3.42,3.46,0
+celebrity_interview,hishab,tugstugi_pause,strict,sources,4,0.0,-1.18,1.83,0
+celebrity_interview,hishab,tugstugi_pause,norm,clips,10,0.51,-1.94,3.28,0
+celebrity_interview,hishab,tugstugi_pause,norm,sources,4,0.51,0.0,0.71,0
+celebrity_interview,hishab,mozilla,strict,clips,10,-30.18,-44.09,-17.29,1
+celebrity_interview,hishab,mozilla,strict,sources,4,-30.18,-35.71,-25.77,1
+celebrity_interview,hishab,mozilla,norm,clips,10,-30.69,-44.17,-18.11,1
+celebrity_interview,hishab,mozilla,norm,sources,4,-30.69,-36.67,-26.07,1
+celebrity_interview,tugstugi,mozilla,strict,clips,10,-31.71,-42.08,-21.61,1
+celebrity_interview,tugstugi,mozilla,strict,sources,4,-31.71,-36.11,-30.14,1
+celebrity_interview,tugstugi,mozilla,norm,clips,10,-33.25,-43.61,-23.1,1
+celebrity_interview,tugstugi,mozilla,norm,sources,4,-33.25,-38.49,-30.35,1
+celebrity_interview,tugstugi_pause,tugstugi,strict,clips,10,1.53,0.0,3.3,0
+celebrity_interview,tugstugi_pause,tugstugi,strict,sources,4,1.53,0.55,3.08,1
+celebrity_interview,tugstugi_pause,tugstugi,norm,clips,10,2.05,0.0,4.5,0
+celebrity_interview,tugstugi_pause,tugstugi,norm,sources,4,2.05,0.55,4.2,1
+class_lecture,hishab,tugstugi,strict,clips,6,2.96,-1.67,6.8,0
+class_lecture,hishab,tugstugi,strict,sources,3,2.96,-7.41,4.42,0
+class_lecture,hishab,tugstugi,norm,clips,6,0.74,-5.24,5.97,0
+class_lecture,hishab,tugstugi,norm,sources,3,0.74,-18.52,4.62,0
+class_lecture,hishab,tugstugi_pause,strict,clips,6,2.22,-4.64,6.57,0
+class_lecture,hishab,tugstugi_pause,strict,sources,3,2.22,-1.54,6.19,0
+class_lecture,hishab,tugstugi_pause,norm,clips,6,-0.74,-4.78,2.22,0
+class_lecture,hishab,tugstugi_pause,norm,sources,3,-0.74,-7.41,1.77,0
+class_lecture,hishab,mozilla,strict,clips,6,-8.52,-17.58,2.49,0
+class_lecture,hishab,mozilla,strict,sources,3,-8.52,-25.93,0.77,0
+class_lecture,hishab,mozilla,norm,clips,6,-9.63,-18.6,-2.3,1
+class_lecture,hishab,mozilla,norm,sources,3,-9.63,-37.04,-0.77,1
+class_lecture,tugstugi,mozilla,strict,clips,6,-11.48,-21.17,-0.38,1
+class_lecture,tugstugi,mozilla,strict,sources,3,-11.48,-19.47,-3.08,1
+class_lecture,tugstugi,mozilla,norm,clips,6,-10.37,-16.35,-4.08,1
+class_lecture,tugstugi,mozilla,norm,sources,3,-10.37,-18.52,-5.38,1
+class_lecture,tugstugi_pause,tugstugi,strict,clips,6,0.74,-4.03,6.42,0
+class_lecture,tugstugi_pause,tugstugi,strict,sources,3,0.74,-11.11,5.38,0
+class_lecture,tugstugi_pause,tugstugi,norm,clips,6,1.48,-3.51,7.53,0
+class_lecture,tugstugi_pause,tugstugi,norm,sources,3,1.48,-11.11,6.15,0
+political_talkshow,hishab,tugstugi,strict,clips,4,-7.03,-18.52,0.61,0
+political_talkshow,hishab,tugstugi,strict,sources,1,-7.03,,,0
+political_talkshow,hishab,tugstugi,norm,clips,4,-6.92,-20.95,0.58,0
+political_talkshow,hishab,tugstugi,norm,sources,1,-6.92,,,0
+political_talkshow,hishab,tugstugi_pause,strict,clips,4,5.47,-3.77,12.96,0
+political_talkshow,hishab,tugstugi_pause,strict,sources,1,5.47,,,0
+political_talkshow,hishab,tugstugi_pause,norm,clips,4,3.08,-9.26,9.52,0
+political_talkshow,hishab,tugstugi_pause,norm,sources,1,3.08,,,0
+political_talkshow,hishab,mozilla,strict,clips,4,-17.97,-24.53,-10.37,1
+political_talkshow,hishab,mozilla,strict,sources,1,-17.97,,,0
+political_talkshow,hishab,mozilla,norm,clips,4,-22.31,-28.3,-16.24,1
+political_talkshow,hishab,mozilla,norm,sources,1,-22.31,,,0
+political_talkshow,tugstugi,mozilla,strict,clips,4,-10.94,-19.44,0.0,0
+political_talkshow,tugstugi,mozilla,strict,sources,1,-10.94,,,0
+political_talkshow,tugstugi,mozilla,norm,clips,4,-15.38,-22.97,-5.36,1
+political_talkshow,tugstugi,mozilla,norm,sources,1,-15.38,,,0
+political_talkshow,tugstugi_pause,tugstugi,strict,clips,4,-12.5,-14.63,-9.35,1
+political_talkshow,tugstugi_pause,tugstugi,strict,sources,1,-12.5,,,0
+political_talkshow,tugstugi_pause,tugstugi,norm,clips,4,-10.0,-12.5,-8.11,1
+political_talkshow,tugstugi_pause,tugstugi,norm,sources,1,-10.0,,,0
